@@ -86,7 +86,7 @@ sync_thread_titles()
 
 # **************************************** Sidebar UI *********************************
 
-st.sidebar.title('LangGraph Good Quality ChatBot')
+st.sidebar.title('LangGraph_Good_Quality_ChatBot')
 
 if st.sidebar.button('New Chat'):
     reset_chat()
