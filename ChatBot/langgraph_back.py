@@ -18,11 +18,12 @@ def chat_node(state: ChatState):
     messages = state['messages']
     response = llm.invoke(messages)
     return {"messages": [response]}
-
+s
 conn = sqlite3.connect(database='chatbot.db', check_same_thread=False)
 # Checkpointer
 checkpointer = SqliteSaver(conn=conn)
 
+print(checkpointer.list(None))
 graph = StateGraph(ChatState)
 graph.add_node("chat_node", chat_node)
 graph.add_edge(START, "chat_node")
